@@ -1,0 +1,93 @@
+<section class="container py-[80px]">
+    <h2 class="text-[clamp(28px,5vw,48px)] mb-[60px] ml-[35px] text-[var(--color-dark-blue)]">
+        Контакты
+    </h2>
+
+    <div class="grid grid-cols-1 xl:grid-cols-[1fr_480px] gap-[60px] items-start px-[35px]">
+        <div class="pt-[10px]">
+            <div class="flex items-center gap-[22px] mb-[30px]">
+                <img src="/src/images/phone-icon.png" alt="Телефон" loading="lazy" class="w-[38px] h-[38px] object-contain">
+                <p class="text-[30px] text-[#4f7baa]">+7 (777) 777-77-77</p>
+            </div>
+
+            <div class="flex items-center gap-[22px] mb-[30px]">
+                <img src="/src/images/location-icon.png" alt="Адрес" loading="lazy" class="w-[38px] h-[38px] object-contain">
+                <p class="text-[30px] text-[#4f7baa]">г. Москва, ш Хорошёвское, д. 45</p>
+            </div>
+
+            <div class="flex items-center gap-[22px] mb-[50px]">
+                <img src="/src/images/question-icon.png" alt="Вопрос" loading="lazy" class="w-[38px] h-[38px] object-contain">
+                <p class="text-[30px] text-[#4f7baa]">Задать вопрос: help@dentistry.ru</p>
+            </div>
+
+            <div class="flex items-center gap-[26px]">
+                <a href="#" aria-label="Telegram">
+                    <img src="/src/images/telegram-icon.png" alt="Telegram" loading="lazy" class="w-[48px] h-[48px] object-contain">
+                </a>
+
+                <a href="#" aria-label="WhatsApp">
+                    <img src="/src/images/whatsapp-icon.png" alt="WhatsApp" loading="lazy" class="w-[48px] h-[48px] object-contain">
+                </a>
+
+                <a href="#" aria-label="VK">
+                    <img src="/src/images/vk-icon.png" alt="VK" loading="lazy" class="w-[48px] h-[48px] object-contain">
+                </a>
+            </div>
+        </div>
+
+        <div class="rounded-[22px] bg-[#2f6da8] px-[36px] py-[28px] text-white">
+            <h3 class="text-center text-[36px] mb-[28px]">
+                Запись на прием
+            </h3>
+
+            <form class="flex flex-col gap-[24px]">
+                <input
+                    type="text"
+                    placeholder="ФИО*"
+                    class="bg-transparent border-b border-white/90 outline-none pb-[8px] placeholder:text-white/90 text-[24px]"
+                >
+
+                <select class="bg-transparent border-b border-white/90 outline-none pb-[8px] text-[24px] text-white">
+                    <option class="text-black">Выберите специалиста*</option>
+                </select>
+
+                <div class="relative">
+                    <input
+                        type="text"
+                        placeholder="Выберите дату*"
+                        class="w-full bg-transparent border-b border-white/90 outline-none pb-[8px] placeholder:text-white/90 text-[24px]"
+                    >
+                    <img src="/src/images/calendar-icon.png" alt="Календарь" loading="lazy" class="absolute right-0 top-[2px] w-[22px] h-[22px] object-contain">
+                </div>
+
+                <select class="bg-transparent border-b border-white/90 outline-none pb-[8px] text-[24px] text-white">
+                    <option class="text-black">Выберите время*</option>
+                </select>
+
+                <input
+                    type="tel"
+                    placeholder="Номер телефона*"
+                    class="bg-transparent border-b border-white/90 outline-none pb-[8px] placeholder:text-white/90 text-[24px]"
+                >
+
+                <input
+                    type="email"
+                    placeholder="Email*"
+                    class="bg-transparent border-b border-white/90 outline-none pb-[8px] placeholder:text-white/90 text-[24px]"
+                >
+
+                <p class="text-[11px] leading-[1.3] text-white/90 max-w-[320px]">
+                    нажимая кнопку, вы даете согласие на обработку ваших персональных данных.
+                    политика конфиденциальности
+                </p>
+
+                <button
+                    type="submit"
+                    class="mx-auto mt-[6px] w-[160px] h-[42px] rounded-[8px] bg-white text-[#7b9bbb] text-[22px]"
+                >
+                    Записаться
+                </button>
+            </form>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,40 @@
+<!-- <body class="bg-var[var(--color-light-blue)] text-[var(--color-dark-blue)]">
+    <header class="py-2">
+        <nav class="mx-auto flex max-w-[1356px] gap-20 px-4">
+            <ul class="flex items-center gap-25 flex-1 justify-end">
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">О
+                        нас</a></li>
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">Услуги</a>
+                </li>
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">Наша
+                        команда</a></li>
+            </ul>
+            <a href="#" class="shrink-0 flex items-center">
+                <img class="w-[118px] h-[118px]" src="../src/images/logo.png" alt="Dentistry">
+            </a>
+            <ul class="flex items-center gap-25 justify-start flex-1">
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">Лицензии</a>
+                </li>
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">Отзывы</a>
+                </li>
+                <li><a href="#"
+                        class="text-[20px] text-[var(--color-dark-blue)] hover:text-[var(--color-sky-blue)] transition-colors duration-[var(--transition-duration)]">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="h-[1083px] bg-cover bg-center bg-no-repeat -mt-20 bg-picture">
+        <div class="container mx-auto h-full flex flex-col justify-center">
+            <h1 class="text-[48px] text-[var(--color-dark-blue)]  ">Профессионализм и забота в<br/> каждой процедуре!</h1>
+            <div class="flex gap-4">
+                <button class=""></button>
+                <button></button>
+            </div>
+        </div>
+    </section>
+</body> -->

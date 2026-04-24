@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="/src/owlcarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="/src/owlcarousel/owl.theme.default.min.css">
+</head>
+
+
+<body class="bg-light-blue text-dark-blue">
+    <!--Меню и баннер-->
+    <div class="relative min-h-screen overflow-hidden">
+        <div class="absolute inset-0 bg-picture"></div> <!--слой с фоновым изображением-->
+            <header class="relative z-10 px-4 sm:px-6 lg:px-[35px] pt-4">
+                <nav class="w-full">
+                    <div class="mx-auto flex max-w-[1596px] items-center justify-between lg:justify-center">
+                        <!--Мобильная версия-->
+                        <a href="#" class="shrink-0 lg:hidden">
+                            <img src="../src/images/logo.png" alt="Dentistry" class="h-[72px] w-[72px] sm:h-[88px] sm:w-[88px]">
+                        </a>
+                        <button type="button" class="flex h-11 w-11 items-center justify-center rounded-md bg-blue text-white lg:hidden" aria-label="Открыть меню">☰</button>
+                        <!--Десктопная версия-->
+                        <div class="hidden lg:flex lg:w-full lg:items-center lg:justify-center lg:gap-8">
+                            <div class="flex items-center gap-8 lg:gap-[100px]">
+                                <a href="#about_us" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">О нас</a>
+                                <a href="#services" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">Услуги</a>
+                                <a href="#comand" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">Наша команда</a>
+                            </div>
+                            <a href="#" class="shrink-0 mx-6 lg:mx-8">
+                                <img src="../src/images/logo.png" alt="Dentistry" class="h-[90px] w-[90px] xl:h-[118px] lg:w-[118px]">
+                            </a>
+                            <div class="flex items-center gap-8 lg:gap-[100px]">
+                                <a href="#licension" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">Лицензии</a>
+                                <a href="#coment" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">Отзывы</a>
+                                <a href="#contact" class="inline-flex items-center text-[20px] lg:text-[25px] text-dark-blue font-[300] transition-colors duration-200 hover:text-sky-blue">Контакты</a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+            
+        <section class="relative z-10 flex min-h-[calc(100vh-100px)] flex-col justify-center px-4 pb-10 pt-10 text-dark-blue sm:px-6 md:px-10 lg:px-[130px] lg:pt-[2%]">
+            <h2 class="max-w-[900px] text-[28px] font-[300] leading-[1.3] sm:text-[36px] md:text-[42px] lg:text-[48px] lg:leading-[1.5]">
+            Профессионализм и забота в<br class="hidden sm:block" />
+            каждой процедуре!
+            </h2>
+            <div class="mt-8 flex flex-col gap-4 sm:mt-10 sm:flex-row sm:items-center sm:gap-6 lg:mt-[54px] lg:gap-[47px]">
+                <button
+                    type="button"
+                    class="h-[50px] rounded-[10px] bg-blue px-8 text-[18px] font-normal text-white transition-colors duration-200 hover:bg-sky-blue sm:px-10 lg:px-[74px] lg:text-[20px]">
+                    Услуги
+                </button>
+                <button
+                    type="button"
+                    class="h-[50px] rounded-[10px] bg-blue px-8 text-[18px] font-normal text-white transition-colors duration-200 hover:bg-sky-blue sm:px-10 lg:px-[74px] lg:text-[20px]">
+                    Контакты
+                </button>
+            </div>
+        </section>
+    </div>
+    <!--О нас-->
+    <section id="about_us" class="container px-4 py-10 sm:px-6 md:px-8 lg:px-0 lg:py-16">
+        <h2 class="mb-6 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-8 lg:ml-25 lg:text-left lg:text-[48px]">О нас</h2>
+        <div class="flex flex-col gap-8 lg:flex-row lg:items-stretch lg:gap-[clamp(40px,9vw,160px)]">           
+            <div class="relative mx-auto w-full max-w-[340px] sm:max-w-[420px] lg:ml-[8%] lg:max-w-[500px] lg:shrink-0 lg:py-25">
+                <img
+                    src="/src/images/tooth.png"
+                    alt="tooth"
+                    width="646"
+                    height="445"
+                    loading="lazy"
+                    class="block w-full h-auto object-contain"
+                >
+                <img
+                    src="/src/images/bigStar.png"
+                    alt="star"
+                    class="absolute left-[18%] top-[22%] h-[42px] w-[42px] sm:h-[52px] sm:w-[52px] lg:h-[69px] lg:w-[69px]"
+                >
+                <img
+                    src="/src/images/bigStar.png"
+                    alt="star"
+                    class="absolute left-[6%] top-[25%] h-[22px] w-[22px] sm:h-[28px] sm:w-[28px] lg:h-[35px] lg:w-[35px]"
+                >
+                <img
+                    src="/src/images/bigStar.png"
+                    alt="star"
+                    class="absolute left-[10%] top-[12%] h-[30px] w-[30px] sm:h-[38px] sm:w-[38px] lg:h-[48px] lg:w-[48px]"
+                >
+            </div>
+            <div class="relative w-full text-dark-blue lg:max-w-[808px] lg:flex-1 lg:pr-[80px] lg:py-20">
+                <div class="space-y-6 text-[18px] leading-[1.45] font-normal sm:text-[20px] lg:space-y-[35px] lg:text-[25px] lg:leading-[1.15]">
+                    <p>
+                    Добро пожаловать в нашу стоматологическую клинику, где забота о вашем здоровье и комфорте — наш главный приоритет!
+                    Мы предлагаем широкий спектр услуг, включая профилактические осмотры, лечение кариеса, ортодонтию и эстетическую
+                    стоматологию.
+                    </p>
+                    <p>
+                    Наша команда высококвалифицированных специалистов использует современные технологии и передовые методы лечения, чтобы
+                    обеспечить вам качественное обслуживание в уютной и дружелюбной атмосфере.
+                    </p>
+                </div>
+                <img
+                    src="/src/images/bigStar.png"
+                    alt="star"
+                    class="absolute bottom-[-24px] right-[6%] h-[42px] w-[42px] sm:h-[52px] sm:w-[52px] lg:bottom-[8%] lg:right-[10%] lg:h-[69px] lg:w-[69px]"
+                >
+                <img
+                    src="/src/images/bigStar.png"
+                    alt="star"
+                    class="absolute bottom-[-14px] right-[20%] h-[22px] w-[22px] sm:h-[28px] sm:w-[28px] lg:bottom-[3%] lg:right-[18%] lg:h-[35px] lg:w-[35px]"
+                >
+            </div>
+        </div>
+    </section>
+    <!--Услуги-->
+    <section id="services" class="container px-4 py-10 sm:px-6 md:px-8 lg:py-16">
+        <h2 class="mb-6 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-8 lg:ml-20 lg:text-left lg:text-[48px]">Услуги</h2>
+        <div class="mt-4 grid grid-cols-1 gap-6 sm:mt-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-[5%] lg:gap-y-[30px] lg:m-[5%]">
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">Профилактические осмотры</h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Регулярные проверки зубов и десен для раннего выявления проблем и поддержания здоровья полости рта.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">
+                    Лечение кариеса
+                </h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Эффективное устранение кариозных поражений с использованием современных материалов и технологий.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">Ортодонтия</h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Коррекция прикуса и выравнивание зубов с помощью брекетов и кап, обеспечивая функциональность и эстетику улыбки.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">
+                    Эстетическая стоматология
+                </h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Услуги по отбеливанию зубов и установке виниров для создания идеальной улыбки.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">
+                    Имплантация зубов
+                </h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Установка высококачественных имплантов для восстановления утраченных зубов и улучшения качества жизни.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+            <div class="relative flex min-h-[260px] flex-col rounded-[20px] border border-dark-blue p-6 text-dark-blue sm:min-h-[280px] lg:min-h-[320px] lg:p-[5%]">
+                <h3 class="mb-6 text-center text-[20px] font-semibold sm:text-[22px] lg:mb-[10%] lg:text-[24px]">
+                    Лечение заболеваний десен
+                </h3>
+                <p class="pr-8 text-[18px] leading-[1.3] font-normal sm:text-[20px] lg:text-[25px] lg:leading-[1.15]">
+                    Комплексное лечение гингивита и пародонтита для сохранения здоровья десен и предотвращения потери зубов.
+                </p>
+                <img src="/src/images/littleTooth.png" alt="little tooth" width="46" height="46" loading="lazy" class="absolute bottom-4 right-4 h-[36px] w-[36px] sm:h-[40px] sm:w-[40px] lg:bottom-[3%] lg:right-[3%] lg:h-[46px] lg:w-[46px]">
+            </div>
+        </div>
+        <div class="mt-8 flex justify-center sm:mt-10 lg:mt-12">
+            <button class="h-[50px] rounded-[10px] bg-blue px-8 text-[18px] text-white transition-colors duration-200 hover:bg-sky-blue sm:px-12 lg:px-[74px] lg:text-[20px]">Записаться на приём</button>
+        </div>
+    </section>
+    <!--Команда специалистов-->
+    <section id="comand" class="container px-4 py-10 sm:px-6 md:px-8 lg:py-16">
+        <h2 class="mb-6 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-10 lg:ml-20 lg:text-left lg:text-[48px]">Наша команда специалистов</h2>
+        <div class="team-carousel owl-carousel owl-theme">
+            <div class="item px-2">
+                <article class="rounded-[20px] border border-black bg-white text-dark-blue overflow-hidden">
+                    <img src="/src/images/Ivanov.png" alt="Иванов Алексей Сергеевич" loading="lazy" class="h-[260px] w-full object-cover sm:h-[300px] lg:h-[371px]">
+                    <div class="p-5 sm:p-6">
+                        <h4 class="mb-5 text-center text-[20px] font-semibold">Иванов Алексей Сергеевич</h4>
+                        <p class="mb-5 text-[18px] sm:text-[20px]">Специальность: Стоматолог-терапевт</p>
+                        <p class="text-[18px] sm:text-[20px]">Стаж работы: 8 лет</p>
+                    </div>
+                </article>
+            </div>
+            <div class="item px-2">
+                <article class="rounded-[20px] border border-black bg-white text-dark-blue overflow-hidden">
+                    <img src="/src/images/Petrova.png" alt="Петрова Мария Владимировна" loading="lazy" class="h-[260px] w-full object-cover sm:h-[300px] lg:h-[371px]">
+                    <div class="p-5 sm:p-6">
+                        <h4 class="mb-5 text-center text-[20px] font-semibold">Петрова Мария Владимировна</h4>
+                        <p class="mb-5 text-[18px] sm:text-[20px]">Специальность: Ортодонт</p>
+                        <p class="text-[18px] sm:text-[20px]">Стаж работы: 5 лет</p>
+                    </div>
+                </article>
+            </div>
+            <div class="item px-2">
+                <article class="rounded-[20px] border border-black bg-white text-dark-blue overflow-hidden">
+                    <img src="/src/images/Sidorov.png" alt="Сидоров Дмитрий Александрович" loading="lazy" class="h-[260px] w-full object-cover sm:h-[300px] lg:h-[371px]">
+                    <div class="p-5 sm:p-6">
+                        <h4 class="mb-5 text-center text-[18px] font-semibold sm:text-[20px] lg:whitespace-nowrap">Сидоров Дмитрий Александрович</h4>
+                        <p class="mb-5 text-[18px] sm:text-[20px]">Специальность: Стоматолог-хирург</p>
+                        <p class="text-[18px] sm:text-[20px]">Стаж работы: 10 лет</p>
+                        </div>
+                </article>
+            </div>
+            <div class="item px-2">
+                <article class="rounded-[20px] border border-black bg-white text-dark-blue overflow-hidden">
+                    <img src="/src/images/Sidorov.png" alt="Сидоров Дмитрий Александрович 2" loading="lazy" class="h-[260px] w-full object-cover sm:h-[300px] lg:h-[371px]">
+                    <div class="p-5 sm:p-6">
+                        <h4 class="mb-5 text-center text-[18px] font-semibold sm:text-[20px] lg:whitespace-nowrap">Сидоров Дмитрий Александрович 2</h4>
+                        <p class="mb-5 text-[18px] sm:text-[20px]">Специальность: Стоматолог-хирург</p>
+                        <p class="text-[18px] sm:text-[20px]">Стаж работы: 10 лет</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Лицензии и сертификаты-->
+    <section id="licension" class="container px-4 py-10 sm:px-6 md:px-8 lg:py-16">
+        <h2 class="mb-6 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-10 lg:ml-20 lg:text-left lg:text-[48px]">Лицензии и сертификаты</h2>
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-x-[20px] lg:items-start">
+            <div class="text-dark-blue text-[18px] leading-[1.3] sm:text-[20px] lg:ml-[10%] lg:text-[24px] lg:leading-[1.15]">
+                <p class="mb-6 lg:mb-[28px]">
+                    В клинике мы придаем огромное значение качеству и безопасности предоставляемых услуг.
+                    Для обеспечения высокого уровня медицинской помощи и доверия наших пациентов,
+                    клиника располагает всеми необходимыми лицензиями и сертификатами.
+                </p>
+                <p class="mb-6 lg:mb-[28px]">
+                    Наша клиника имеет действующую лицензию на осуществление медицинской деятельности,
+                    выданную Министерством здравоохранения. Это подтверждает, что мы соответствуем всем
+                    требованиям и стандартам, установленным законодательством. Лицензия охватывает широкий
+                    спектр стоматологических услуг, включая терапевтическую, хирургическую, ортодонтическую
+                    и ортопедическую стоматологию.
+                </p>
+                <p class="mb-6 lg:mb-[28px]">
+                    Все наши врачи имеют соответствующие сертификаты, подтверждающие их квалификацию и
+                    специализацию. Мы регулярно проводим обучение и повышение квалификации нашего
+                    медицинского персонала, чтобы быть в курсе последних достижений в области стоматологии.
+                </p>
+                <p class="mb-0 lg:mb-[28px]">
+                    Кроме того, клиника сертифицирована по международным стандартам качества, что гарантирует
+                    соответствие нашим внутренним протоколам и стандартам оказания медицинских услуг.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-2 lg:gap-[20px] lg:pt-[10px]">
+                <div class="flex justify-center lg:items-center lg:justify-self-end">
+                    <img
+                    src="/src/images/licension.png"
+                    alt="Лицензия"
+                    loading="lazy"
+                    class="h-auto w-full max-w-[220px] rounded-[20px] border border-dark-blue object-cover">
+                </div>
+                <div class="flex flex-col items-center gap-5 lg:gap-[20px]">
+                    <img
+                    src="/src/images/licension.png"
+                    alt="Лицензия"
+                    loading="lazy"
+                    class="h-auto w-full max-w-[220px] rounded-[20px] border border-dark-blue object-cover">
+                    <img
+                    src="/src/images/licension.png"
+                    alt="Лицензия"
+                    loading="lazy"
+                    class="h-auto w-full max-w-[220px] rounded-[20px] border border-dark-blue object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--Отзывы-->
+    <section id="coment" class="container px-4 py-10 sm:px-6 md:px-8 lg:py-16">
+        <h2 class="mb-6 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-10 lg:ml-20 lg:text-left lg:text-[48px]">Клиенты о нас</h2>
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-[22px]">
+            <div class="min-h-[200px] rounded-[24px] border border-dark-blue bg-white p-5">
+                <div class="mb-4 flex items-center gap-[14px] lg:mb-[18px]">
+                    <img src="/src/images/Elena.png" alt="Елена К." loading="lazy" class="h-[54px] w-[54px] rounded-full object-cover">
+                    <h3 class="text-[22px] text-dark-blue sm:text-[24px] lg:text-[25px]">Елена К.</h3>
+                </div>
+                <p class="text-[17px] leading-[1.4] text-dark-blue sm:text-[18px] lg:leading-[1.35]">
+                    Я была на приеме у стоматолога с острой болью. Меня быстро приняли, сделали необходимые процедуры и назначили лечение. Очень понравилось отношение врачей — они действительно заботятся о своих пациентах. Теперь только сюда!
+                </p>
+            </div>
+            <div class="min-h-[200px] rounded-[24px] border border-dark-blue bg-white p-5">
+                <div class="mb-4 flex items-center gap-[14px] lg:mb-[18px]">
+                    <img src="/src/images/Igor.png" alt="Игорь С." loading="lazy" class="h-[54px] w-[54px] rounded-full object-cover">
+                    <h3 class="text-[22px] text-dark-blue sm:text-[24px] lg:text-[25px]">Игорь С.</h3>
+                </div>
+                <p class="text-[17px] leading-[1.4] text-dark-blue sm:text-[18px] lg:leading-[1.35]">
+                    В этой клинике мне сделали ортодонтическое лечение. Я носил брекеты почти два года, и результат превзошел все ожидания! Персонал всегда был дружелюбен, а врачи объясняли каждый этап лечения. Рекомендую всем, кто хочет исправить свою улыбку!
+                </p>
+            </div>
+            <div class="min-h-[200px] rounded-[24px] border border-dark-blue bg-white p-5 md:col-span-2 lg:col-span-1">
+                <div class="mb-4 flex items-center gap-[14px] lg:mb-[18px]">
+                    <img src="/src/images/Anna.png" alt="Анна П." loading="lazy" class="h-[54px] w-[54px] rounded-full object-cover">
+                    <h3 class="text-[22px] text-dark-blue sm:text-[24px] lg:text-[25px]">Анна П.</h3>
+                </div>
+                <p class="text-[17px] leading-[1.4] text-dark-blue sm:text-[18px] lg:leading-[1.35]">
+                    Я давно искала хорошую стоматологическую клинику, и, наконец, нашла «Здоровую Улыбку». Врачи здесь очень внимательные и профессиональные. Я делала чистку зубов и пломбировала одну дырочку — все прошло быстро и безболезненно. Обязательно приду снова!
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="container px-4 py-10 sm:px-6 md:px-8 lg:py-16">
+        <h2 class="mb-8 text-center text-[30px] font-medium text-dark-blue sm:text-[36px] lg:mb-15 lg:ml-20 lg:text-left lg:text-[48px]">Контакты</h2>
+        <div class="flex flex-col gap-10 lg:flex-row lg:items-stretch lg:justify-between">
+            <!--Левая часть-->
+            <div class="flex flex-col gap-5 text-blue font-normal lg:ml-20 lg:w-[48%]">
+                <div class="flex items-center gap-4 sm:gap-6 lg:gap-10 lg:mb-[30px]">
+                    <img src="/src/images/Phone.png" alt="Phone" loading="lazy" class="h-[30px] w-[30px] object-contain sm:h-[34px] sm:w-[34px] lg:h-[38px] lg:w-[38px]">
+                    <p class="text-[20px] text-blue sm:text-[22px] lg:text-[25px]">+7 (777) 777-77-77</p>
+                </div>
+                <div class="flex items-center gap-4 sm:gap-6 lg:gap-10 lg:mb-[30px]">
+                    <img src="/src/images/Map.png" alt="Address" loading="lazy" class="h-[30px] w-[30px] object-contain sm:h-[34px] sm:w-[34px] lg:h-[38px] lg:w-[38px]">
+                    <p class="text-[20px] text-blue sm:text-[22px] lg:text-[25px]">г. Москва, ш Хорошёвское, д. 45</p>
+                </div>
+                <div class="flex items-center gap-4 sm:gap-6 lg:gap-10 lg:mb-[50px]">
+                    <img src="/src/images/Question.png" alt="Question" loading="lazy" class="h-[30px] w-[30px] object-contain sm:h-[34px] sm:w-[34px] lg:h-[38px] lg:w-[38px]">
+                    <p class="text-[20px] text-blue sm:text-[22px] lg:text-[25px]">Задать вопрос: help@dentistry.ru</p>
+                </div>
+                <div class="flex items-center gap-6 lg:gap-10">
+                    <a href="#" aria-label="Telegram" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Telegram.png" alt="Telegram" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Whatsap.png" alt="WhatsApp" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+
+                    <a href="#" aria-label="VK" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Vk.png" alt="VK" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+                </div>
+            </div>
+            <!--Правая часть-->
+            <div class="w-full rounded-[20px] bg-blue text-white lg:mr-20 lg:max-w-[550px]">
+                <h3 class="px-4 pt-6 text-center text-[28px] sm:text-[30px] lg:mt-[5%] lg:text-[32px]">Запись на прием</h3>
+                <form class="flex flex-col gap-8 px-5 py-6 text-[18px] font-normal sm:px-8 sm:py-8 sm:text-[20px] lg:gap-10 lg:px-10">
+                    <div class="relative">
+                        <input type="text" placeholder="ФИО*" class="w-full bg-transparent px-4 pb-2 outline-none placeholder-white">
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <div class="relative">
+                        <select class="w-full appearance-none bg-transparent px-4 pb-2 text-white outline-none cursor-pointer">
+                            <option class="text-black">Выберите специалиста*</option>
+                        </select>
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <div class="relative">
+                        <select class="w-full appearance-none bg-transparent px-4 pb-2 text-white outline-none cursor-pointer">
+                            <option class="text-black">Выберите дату*</option>
+                        </select>
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <div class="relative">
+                        <select class="w-full appearance-none bg-transparent px-4 pb-2 text-white outline-none cursor-pointer">
+                            <option class="text-black">Выберите время*</option>
+                        </select>
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <div class="relative">
+                        <input type="tel" placeholder="Номер телефона*" class="w-full bg-transparent px-4 pb-2 outline-none placeholder-white">
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <div class="relative">
+                        <input type="email" placeholder="Email*" class="w-full bg-transparent px-4 pb-2 outline-none placeholder-white">
+                        <div class="absolute bottom-0 left-0 h-6 w-full border-b-2 border-l-2 border-r-2 border-white"></div>
+                    </div>
+                    <p class="text-[11px] opacity-90 sm:text-[12px]">
+                    Нажимая кнопку, вы даете согласие на обработку ваших персональных данных.<br>
+                        <a href="#" class="underline hover:no-underline">Политика конфиденциальности</a>
+                    </p>
+                    <div class="flex justify-center">
+                        <button class="h-[43px] w-full max-w-[220px] rounded-[10px] bg-white text-[18px] text-blue transition-colors duration-200 hover:bg-sky-blue sm:text-[20px]">
+                            Записаться
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="container px-4 pb-10 pt-12 sm:px-6 md:px-8 lg:mt-[10%] lg:mb-[6%] lg:pt-0">
+        <section class="flex flex-col items-center gap-10 text-center md:flex-row md:items-start md:justify-between md:text-left">
+            <!--Левая часть-->
+            <div class="flex flex-col items-center gap-4 text-[18px] font-normal text-blue sm:text-[20px] md:items-start lg:ml-20 lg:gap-5">
+                <a href="#about_us" class="transition-colors duration-200 hover:text-sky-blue">О нас</a>
+                <a href="#services" class="transition-colors duration-200 hover:text-sky-blue">Услуги</a>
+                <a href="#comand" class="transition-colors duration-200 hover:text-sky-blue">Наша команда</a>
+                <a href="#licension" class="transition-colors duration-200 hover:text-sky-blue">Лицензии и сертификаты</a>
+                <a href="#coment" class="transition-colors duration-200 hover:text-sky-blue">Клиенты о нас</a>
+                <a href="#contact" class="transition-colors duration-200 hover:text-sky-blue">Контакты</a>
+            </div>
+            <!--Правая часть-->
+            <div class="flex flex-col items-center gap-4 text-[18px] font-normal text-blue sm:text-[20px] md:items-end md:text-right lg:mr-20 lg:gap-5">
+                <p>+7 (777) 777-77-77</p>
+                <p>help@dentistry.ru</p>
+                <p class="max-w-[320px]">г. Москва, ш Хорошёвское, д. 45</p>
+                <div class="mt-2 flex items-center justify-center gap-6 sm:gap-8 lg:mt-[15%] lg:gap-10">
+                    <a href="#" aria-label="Telegram" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Telegram.png" alt="Telegram" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+                    <a href="#" aria-label="VK" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Vk.png" alt="VK" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+                    <a href="#" aria-label="WhatsApp" class="block h-[42px] w-[42px] sm:h-[46px] sm:w-[46px] lg:h-[48px] lg:w-[48px]">
+                        <img src="/src/images/Whatsap.png" alt="WhatsApp" loading="lazy" class="block h-full w-full object-contain">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/src/owlcarousel/owl.carousel.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('.team-carousel').owlCarousel({
+            loop: true,
+            margin: 20,
+            dots: true,
+            smartSpeed: 600,
+            responsive: {
+                0: {
+                    items: 1,
+                },
+                768: {
+                    items: 2,
+                },
+                1024: {
+                    items: 3,
+                }
+            }
+            });
+        });
+    </script>
+</body>
+
+</html>
